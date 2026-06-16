@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Studio | Morphitecture</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav id="main-nav" class="glass-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo" target="_self">
+                <span class="logo-icon"><svg viewBox="0 0 40 40" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M20 2L4 12v16l16 10 16-10V12L20 2z" stroke="currentColor" stroke-width="2" fill="none"/>
+  <path d="M20 2v36M4 12l16 10 16-10" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+  <path d="M12 17v12l8 5 8-5V17" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+  <circle cx="20" cy="20" r="3" fill="currentColor" opacity="0.8"/>
+</svg></span>
+                <span class="logo-text">MORPHITECTURE</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" target="_self">Home</a></li>
+                <li><a href="studio.html" class="active" target="_self">Studio</a></li>
+                <li><a href="gallery.html" target="_self">Gallery</a></li>
+                <li><a href="pricing.html" target="_self">Pricing</a></li>
+                <li><a href="blog.html" target="_self">Innovation</a></li>
+                <li><a href="dashboard.html" target="_self">Dashboard</a></li>
+                <li><a href="contact.html" class="nav-cta" target="_self">Consult</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section id="studio" class="studio-section page-studio">
+        <div class="section-header">
+            <span class="section-label">Design Studio</span>
+            <h2>Build Your Digital Twin</h2>
+            <p>Interactive 3D configuration with real-time pricing & modern architectural designs</p>
+        </div>
+        <div class="studio-layout">
+            <aside class="control-panel" id="control-panel">
+                <div class="panel-header"><h3>Configuration</h3><span class="panel-badge">Live</span></div>
+
+                <!-- HOUSE STYLE -->
+                <div class="control-group">
+                    <label class="control-label">House Style</label>
+                    <div class="style-selector">
+                        <button class="style-btn active" data-style="modern">
+                            <svg viewBox="0 0 40 40"><rect x="8" y="8" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"/><rect x="14" y="20" width="6" height="12" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="22" y="14" width="6" height="8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+                            <span>Modern</span>
+                        </button>
+                        <button class="style-btn" data-style="apartment">
+                            <svg viewBox="0 0 40 40"><rect x="10" y="5" width="20" height="30" fill="none" stroke="currentColor" stroke-width="2"/><line x1="10" y1="15" x2="30" y2="15" stroke="currentColor" stroke-width="1"/><line x1="10" y1="25" x2="30" y2="25" stroke="currentColor" stroke-width="1"/><rect x="14" y="8" width="4" height="4" fill="none" stroke="currentColor" stroke-width="1"/><rect x="22" y="8" width="4" height="4" fill="none" stroke="currentColor" stroke-width="1"/><rect x="14" y="18" width="4" height="4" fill="none" stroke="currentColor" stroke-width="1"/><rect x="22" y="18" width="4" height="4" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+                            <span>Apartment</span>
+                        </button>
+                        <button class="style-btn" data-style="bungalow">
+                            <svg viewBox="0 0 40 40"><path d="M20 5L5 18h30z" fill="none" stroke="currentColor" stroke-width="2"/><rect x="8" y="18" width="24" height="16" fill="none" stroke="currentColor" stroke-width="2"/><rect x="16" y="26" width="8" height="8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+                            <span>Bungalow</span>
+                        </button>
+                        <button class="style-btn" data-style="villa">
+                            <svg viewBox="0 0 40 40"><rect x="5" y="15" width="30" height="20" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 15L20 5l15 10" fill="none" stroke="currentColor" stroke-width="2"/><rect x="8" y="22" width="8" height="8" fill="none" stroke="currentColor" stroke-width="1"/><rect x="24" y="22" width="8" height="8" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+                            <span>Villa</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- PLOT SIZE -->
+                <div class="control-group">
+                    <label class="control-label">Plot Size</label>
+                    <div class="radio-group plot-size-group">
+                        <label class="radio-btn"><input type="radio" name="plotSize" value="120" checked><span>120 yd²</span></label>
+                        <label class="radio-btn"><input type="radio" name="plotSize" value="250"><span>250 yd²</span></label>
+                        <label class="radio-btn"><input type="radio" name="plotSize" value="500"><span>500 yd²</span></label>
+                        <label class="radio-btn"><input type="radio" name="plotSize" value="750"><span>750 yd²</span></label>
+                        <label class="radio-btn"><input type="radio" name="plotSize" value="1000"><span>1000 yd²</span></label>
+                        <label class="radio-btn"><input type="radio" name="plotSize" value="1500"><span>1500 yd²</span></label>
+                    </div>
+                </div>
+
+                <!-- PLOT SHAPE -->
+                <div class="control-group">
+                    <label class="control-label">Plot Shape</label>
+                    <div class="shape-selector">
+                        <button class="shape-btn active" data-shape="square">
+                            <svg viewBox="0 0 40 40"><rect x="8" y="8" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                            <span>Square</span>
+                        </button>
+                        <button class="shape-btn" data-shape="rectangle">
+                            <svg viewBox="0 0 40 40"><rect x="4" y="12" width="32" height="16" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                            <span>Wide</span>
+                        </button>
+                        <button class="shape-btn" data-shape="long">
+                            <svg viewBox="0 0 40 40"><rect x="12" y="4" width="16" height="32" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                            <span>Long</span>
+                        </button>
+                        <button class="shape-btn" data-shape="l-shape">
+                            <svg viewBox="0 0 40 40"><path d="M8 8h15v10h9v14H8z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                            <span>L-Shape</span>
+                        </button>
+                        <button class="shape-btn" data-shape="u-shape">
+                            <svg viewBox="0 0 40 40"><path d="M8 8h24v8H28v16H12V16H8z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                            <span>U-Shape</span>
+                        </button>
+                        <button class="shape-btn" data-shape="courtyard">
+                            <svg viewBox="0 0 40 40"><rect x="5" y="5" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2"/><rect x="14" y="14" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+                            <span>Courtyard</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- FLOORS -->
+                <div class="control-group">
+                    <label class="control-label">Floors <span class="control-value" id="floor-value">1</span></label>
+                    <input type="range" class="range-slider" id="floor-slider" min="1" max="4" value="1" step="1">
+                    <div class="range-labels"><span>1</span><span>2</span><span>3</span><span>4</span></div>
+                </div>
+
+                <!-- MATERIAL -->
+                <div class="control-group">
+                    <label class="control-label">Material</label>
+                    <div class="material-grid">
+                        <button class="material-btn active" data-material="concrete"><div class="material-swatch" style="background:#8a8f98;"></div><span>Concrete</span></button>
+                        <button class="material-btn" data-material="glass"><div class="material-swatch" style="background:#a8d8ea;opacity:0.6;"></div><span>Glass</span></button>
+                        <button class="material-btn" data-material="wood"><div class="material-swatch" style="background:#c4a77d;"></div><span>Wood</span></button>
+                        <button class="material-btn" data-material="brick"><div class="material-swatch" style="background:#b5654c;"></div><span>Brick</span></button>
+                        <button class="material-btn" data-material="stone"><div class="material-swatch" style="background:#7a7a72;"></div><span>Stone</span></button>
+                        <button class="material-btn" data-material="marble"><div class="material-swatch" style="background:#e8e4e0;"></div><span>Marble</span></button>
+                    </div>
+                </div>
+
+                <!-- DRAG & DROP ELEMENTS PALETTE -->
+                <div class="control-group">
+                    <label class="control-label">Elements Palette <span class="control-sublabel">Drag onto house</span></label>
+                    <div class="elements-palette" id="elements-palette">
+                        <div class="palette-category">
+                            <span class="palette-cat-label">🚪 Doors</span>
+                            <div class="palette-items">
+                                <div class="palette-item" draggable="true" data-element="door" data-design="modern" title="Modern Door">
+                                    <svg viewBox="0 0 32 32" width="24" height="24"><rect x="4" y="2" width="24" height="28" fill="none" stroke="currentColor" stroke-width="2"/><rect x="8" y="6" width="16" height="20" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+                                </div>
+                                <div class="palette-item" draggable="true" data-element="door" data-design="classic" title="Classic Door">
+                                    <svg viewBox="0 0 32 32" width="24" height="24"><rect x="4" y="2" width="24" height="28" fill="none" stroke="currentColor" stroke-width="2"/><line x1="16" y1="2" x2="16" y2="30" stroke="currentColor" stroke-width="1"/><circle cx="22" cy="16" r="2" fill="none" stroke="currentColor"/></svg>
+                                </div>
+                                <div class="palette-item" draggable="true" data-element="door" data-design="french" title="French Door">
+                                    <svg viewBox="0 0 32 32" width="24" height="24"><rect x="4" y="2" width="24" height="28" fill="none" stroke="currentColor" stroke-width="2"/><line x1="16" y1="2" x2="16" y2="30" stroke="currentColor" stroke-width="1"/><line x1="4" y1="10" x2="28" y2="10" stroke="currentColor" stroke-width="1"/><line x1="4" y1="20" x2="28" y2="20" stroke="currentColor" stroke-width="1"/></svg>
+                                </div>
+                                <div class="palette-item" draggable="true" data-element="door" data-design="sliding" title="Sliding Door">
+                                    <svg viewBox="0 0 32 32" width="24" height="24"><rect x="2" y="2" width="14" height="28" fill="none" stroke="currentColor" stroke-width="2"/><rect x="16" y="2" width="14" height="28" fill="none" stroke="currentColor" stroke-width="2" opacity="0.4"/></svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="palette-category">
+                            <span class="palette-cat-label">🪟 Windows</span>
+                            <div class="palette-items">
+                                <div class="palette-item" draggable="true" data-element="window" data-design="modern" title="Modern Window">
+                                    <svg viewBox="0 0 32 32" width="24" height="24"><rect x="4" y="6" width="24" height="20" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                </div>
+                                <div class="palette-item" draggable="true" data-element="window" data-design="bay" title="Bay Window">
+                                    <svg viewBox="0 0 32 32" width="24" height="24"><polygon points="6,8 16,4 26,8 26,26 6,26" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                </div>
+                                <div class="palette-item" draggable="true" data-element="window" data-design="arched" title="Arched Window">
+                                    <svg viewBox="0 0 32 32" width="24" height="24"><path d="M4 28V14a12 12 0 0 1 24 0v14z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                </div>
+                                <div class="palette-item" draggable="true" data-element="window" data-design="floor" title="Floor-to-Ceiling">
+                                    <svg viewBox="0 0 32 32" width="24" height="24"><rect x="6" y="2" width="20" height="28" fill="none" stroke="currentColor" stroke-width="2"/><line x1="6" y1="10" x2="26" y2="10" stroke="currentColor" stroke-width="1"/><line x1="6" y1="18" x2="26" y2="18" stroke="currentColor" stroke-width="1"/></svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="palette-category">
+                            <span class="palette-cat-label">🏛️ Balconies</span>
+                            <div class="palette-items">
+                                <div class="palette-item" draggable="true" data-element="balcony" data-design="glass" title="Glass Balcony">
+                                    <svg viewBox="0 0 32 32" width="24" height="24"><rect x="2" y="12" width="28" height="4" fill="none" stroke="currentColor" stroke-width="2"/><line x1="4" y1="16" x2="4" y2="28" stroke="currentColor" stroke-width="1"/><line x1="28" y1="16" x2="28" y2="28" stroke="currentColor" stroke-width="1"/></svg>
+                                </div>
+                                <div class="palette-item" draggable="true" data-element="balcony" data-design="metal" title="Metal Railing">
+                                    <svg viewBox="0 0 32 32" width="24" height="24"><rect x="2" y="12" width="28" height="4" fill="none" stroke="currentColor" stroke-width="2"/><line x1="8" y1="16" x2="8" y2="28" stroke="currentColor" stroke-width="1.5"/><line x1="16" y1="16" x2="16" y2="28" stroke="currentColor" stroke-width="1.5"/><line x1="24" y1="16" x2="24" y2="28" stroke="currentColor" stroke-width="1.5"/></svg>
+                                </div>
+                                <div class="palette-item" draggable="true" data-element="balcony" data-design="concrete" title="Concrete Balcony">
+                                    <svg viewBox="0 0 32 32" width="24" height="24"><rect x="2" y="12" width="28" height="6" fill="none" stroke="currentColor" stroke-width="2"/><rect x="2" y="18" width="28" height="10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+                                </div>
+                                <div class="palette-item" draggable="true" data-element="balcony" data-design="planter" title="Planter Balcony">
+                                    <svg viewBox="0 0 32 32" width="24" height="24"><rect x="2" y="12" width="28" height="4" fill="none" stroke="currentColor" stroke-width="2"/><rect x="2" y="16" width="28" height="6" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="14" r="2" fill="currentColor"/><circle cx="16" cy="14" r="2" fill="currentColor"/><circle cx="24" cy="14" r="2" fill="currentColor"/></svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="palette-category">
+                            <span class="palette-cat-label">🏠 Porch</span>
+                            <div class="palette-items">
+                                <div class="palette-item" draggable="true" data-element="porch" data-design="covered" title="Covered Porch">
+                                    <svg viewBox="0 0 32 32" width="24" height="24"><rect x="4" y="16" width="24" height="12" fill="none" stroke="currentColor" stroke-width="2"/><line x1="2" y1="16" x2="30" y2="16" stroke="currentColor" stroke-width="2"/></svg>
+                                </div>
+                                <div class="palette-item" draggable="true" data-element="porch" data-design="open" title="Open Porch">
+                                    <svg viewBox="0 0 32 32" width="24" height="24"><rect x="4" y="20" width="24" height="8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+                                </div>
+                                <div class="palette-item" draggable="true" data-element="porch" data-design="veranda" title="Veranda">
+                                    <svg viewBox="0 0 32 32" width="24" height="24"><rect x="2" y="14" width="28" height="14" fill="none" stroke="currentColor" stroke-width="2"/><line x1="6" y1="14" x2="6" y2="28" stroke="currentColor" stroke-width="1"/><line x1="26" y1="14" x2="26" y2="28" stroke="currentColor" stroke-width="1"/></svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="palette-category">
+                            <span class="palette-cat-label">🚗 Garage</span>
+                            <div class="palette-items">
+                                <div class="palette-item" draggable="true" data-element="garage" data-design="single" title="Single Car">
+                                    <svg viewBox="0 0 32 32" width="24" height="24"><rect x="6" y="8" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"/><line x1="6" y1="14" x2="26" y2="14" stroke="currentColor" stroke-width="1"/></svg>
+                                </div>
+                                <div class="palette-item" draggable="true" data-element="garage" data-design="double" title="Double Car">
+                                    <svg viewBox="0 0 32 32" width="24" height="24"><rect x="2" y="8" width="28" height="20" fill="none" stroke="currentColor" stroke-width="2"/><line x1="2" y1="14" x2="30" y2="14" stroke="currentColor" stroke-width="1"/><line x1="16" y1="8" x2="16" y2="28" stroke="currentColor" stroke-width="1"/></svg>
+                                </div>
+                                <div class="palette-item" draggable="true" data-element="garage" data-design="portico" title="Car Portico">
+                                    <svg viewBox="0 0 32 32" width="24" height="24"><line x1="2" y1="8" x2="30" y2="8" stroke="currentColor" stroke-width="2"/><line x1="6" y1="8" x2="6" y2="28" stroke="currentColor" stroke-width="1.5"/><line x1="26" y1="8" x2="26" y2="28" stroke="currentColor" stroke-width="1.5"/></svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="palette-category">
+                            <span class="palette-cat-label">🌳 Garden</span>
+                            <div class="palette-items">
+                                <div class="palette-item" draggable="true" data-element="garden" data-design="front" title="Front Garden">
+                                    <svg viewBox="0 0 32 32" width="24" height="24"><rect x="4" y="20" width="24" height="8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="16" r="3" fill="currentColor"/><circle cx="16" cy="14" r="3" fill="currentColor"/><circle cx="22" cy="16" r="3" fill="currentColor"/></svg>
+                                </div>
+                                <div class="palette-item" draggable="true" data-element="garden" data-design="central" title="Central Courtyard">
+                                    <svg viewBox="0 0 32 32" width="24" height="24"><rect x="2" y="2" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2"/><rect x="10" y="10" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="3" fill="currentColor"/></svg>
+                                </div>
+                                <div class="palette-item" draggable="true" data-element="garden" data-design="backyard" title="Backyard">
+                                    <svg viewBox="0 0 32 32" width="24" height="24"><rect x="4" y="4" width="24" height="12" fill="none" stroke="currentColor" stroke-width="2"/><rect x="4" y="16" width="24" height="12" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="22" r="2" fill="currentColor"/><circle cx="22" cy="22" r="2" fill="currentColor"/></svg>
+                                </div>
+                                <div class="palette-item" draggable="true" data-element="garden" data-design="pool" title="Swimming Pool">
+                                    <svg viewBox="0 0 32 32" width="24" height="24"><rect x="6" y="18" width="20" height="10" fill="none" stroke="currentColor" stroke-width="2" rx="2"/><line x1="8" y1="22" x2="24" y2="22" stroke="currentColor" stroke-width="1"/></svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BOUNDARY WALL -->
+                <div class="control-group">
+                    <label class="control-label">Boundary Wall</label>
+                    <div class="wall-options">
+                        <label class="wall-toggle">
+                            <input type="checkbox" id="toggle-boundary" checked>
+                            <span class="toggle-slider"></span>
+                            <span class="toggle-label">Enable Boundary Wall</span>
+                        </label>
+                        <div class="wall-style-selector" id="wall-style-selector">
+                            <button class="wall-style-btn active" data-wall="concrete">Concrete</button>
+                            <button class="wall-style-btn" data-wall="brick">Brick</button>
+                            <button class="wall-style-btn" data-wall="fence">Metal Fence</button>
+                            <button class="wall-style-btn" data-wall="glass">Glass Fence</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GATE -->
+                <div class="control-group">
+                    <label class="control-label">Main Gate</label>
+                    <div class="gate-options">
+                        <label class="gate-toggle">
+                            <input type="checkbox" id="toggle-gate" checked>
+                            <span class="toggle-slider"></span>
+                            <span class="toggle-label">Enable Main Gate</span>
+                        </label>
+                        <div class="gate-style-selector" id="gate-style-selector">
+                            <button class="gate-style-btn active" data-gate="sliding">Sliding</button>
+                            <button class="gate-style-btn" data-gate="swing">Swing</button>
+                            <button class="gate-style-btn" data-gate="modern">Modern</button>
+                            <button class="gate-style-btn" data-gate="wrought">Wrought Iron</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CUSTOMIZE -->
+                <div class="control-group customize-group">
+                    <button class="btn btn-primary btn-full btn-glow customize-btn" id="customize-btn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+                        <span>Customize Design</span>
+                    </button>
+                    <p class="customize-hint">Click to generate a new unique layout</p>
+                </div>
+
+                <!-- PRICE PANEL -->
+                <div class="price-panel">
+                    <div class="price-row"><span>Base Rate</span><span id="base-rate">PKR 4,500/yd²</span></div>
+                    <div class="price-row"><span>Plot Size</span><span id="price-plot-size">120 yd²</span></div>
+                    <div class="price-row"><span>Floor Multiplier</span><span id="floor-multiplier">× 1.0</span></div>
+                    <div class="price-divider"></div>
+                    <div class="price-total"><span>Estimated Total</span><span class="price-amount" id="total-price">PKR 540,000</span></div>
+                    <button class="btn btn-primary btn-full" id="save-config-btn">Save Configuration</button>
+                </div>
+            </aside>
+
+            <!-- VIEWPORT -->
+            <div class="viewport-container" id="viewport-container">
+                <div class="viewport-header">
+                    <div class="viewport-title"><span class="viewport-dot"></span><span>Live Preview</span></div>
+                    <div class="viewport-actions">
+                        <button class="viewport-btn" id="reset-camera" title="Reset Camera"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
+                        <button class="viewport-btn" id="capture-render" title="Capture Render"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></button>
+                        <button class="viewport-btn" id="day-night-toggle" title="Switch to Night Mode"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+                        <button class="viewport-btn" id="fullscreen-viewport" title="Fullscreen"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg></button>
+                    </div>
+                </div>
+                <div class="viewport-canvas-wrapper" id="viewport-canvas-wrapper">
+                    <canvas id="studio-canvas"></canvas>
+                    <div class="viewport-overlay" id="viewport-overlay">
+                        <div class="overlay-hint">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+                            <span>Drag elements from palette • Click doors/windows to interact</span>
+                        </div>
+                    </div>
+                    <div class="drop-zone-indicator" id="drop-zone-indicator">
+                        <span>Drop here to place</span>
+                    </div>
+                </div>
+                <div class="viewport-footer">
+                    <div class="viewport-metric"><span class="metric-label">Triangles</span><span class="metric-value" id="tri-count">0</span></div>
+                    <div class="viewport-metric"><span class="metric-label">FPS</span><span class="metric-value" id="fps-counter">60</span></div>
+                    <div class="viewport-metric"><span class="metric-label">Design ID</span><span class="metric-value" id="design-id">#001</span></div>
+                    <div class="viewport-metric"><span class="metric-label">Style</span><span class="metric-value" id="style-display">Modern</span></div>
+                </div>
+            </div>
+        </div>
+        <button class="mobile-panel-toggle" id="mobile-panel-toggle"><span>Configuration</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg></button>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo" target="_self">
+                    <span class="logo-icon"><svg viewBox="0 0 40 40" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M20 2L4 12v16l16 10 16-10V12L20 2z" stroke="currentColor" stroke-width="2" fill="none"/>
+  <path d="M20 2v36M4 12l16 10 16-10" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+  <path d="M12 17v12l8 5 8-5V17" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+  <circle cx="20" cy="20" r="3" fill="currentColor" opacity="0.8"/>
+</svg></span>
+                    <span class="logo-text">MORPHITECTURE</span>
+                </a>
+                <p>Replacing static blueprints with interactive 3D digital twins for participative home design.</p>
+                <div class="social-links">
+                    <a href="https://x.com/morphitecture" aria-label="X (Twitter)" target="_blank" rel="noopener noreferrer">𝕏</a>
+                    <a href="https://linkedin.com/company/morphitecture" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">in</a>
+                    <a href="https://instagram.com/morphitecture" aria-label="Instagram" target="_blank" rel="noopener noreferrer">📷</a>
+                    <a href="https://youtube.com/@morphitecture" aria-label="YouTube" target="_blank" rel="noopener noreferrer">▶</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Platform</h4>
+                <ul>
+                    <li><a href="studio.html" target="_self">Design Studio</a></li>
+                    <li><a href="gallery.html" target="_self">Gallery</a></li>
+                    <li><a href="pricing.html" target="_self">Pricing</a></li>
+                    <li><a href="dashboard.html" target="_self">Dashboard</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="blog.html" target="_self">Innovation Hub</a></li>
+                    <li><a href="contact.html" target="_self">Documentation</a></li>
+                    <li><a href="contact.html" target="_self">API Reference</a></li>
+                    <li><a href="blog.html" target="_self">Community</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="studio.html" target="_self">About Us</a></li>
+                    <li><a href="contact.html" target="_self">Contact</a></li>
+                    <li><a href="contact.html" target="_self">Careers</a></li>
+                    <li><a href="contact.html" target="_self">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Morphitecture. All rights reserved.</p>
+            <p class="footer-credit">Built with Three.js & vanilla web technologies</p>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="success-modal">
+        <div class="modal-content glass-card">
+            <div class="modal-icon">✓</div>
+            <h3>Configuration Saved!</h3>
+            <p>Your design has been saved to your dashboard.</p>
+            <button class="btn btn-primary" id="modal-close">Continue</button>
+        </div>
+    </div>
+
+    <div class="bottom-sheet-overlay" id="bottom-sheet-overlay"></div>
+    <div class="bottom-sheet" id="bottom-sheet">
+        <div class="bottom-sheet-handle"></div>
+        <div class="bottom-sheet-content" id="bottom-sheet-content"></div>
+    </div>
+
+    <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

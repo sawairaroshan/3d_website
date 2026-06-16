@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Morphitecture</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+<base target="_blank">
+</head>
+<body>
+    <nav id="main-nav" class="glass-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo" target="_self">
+                <span class="logo-icon">◈</span>
+                <span class="logo-text">MORPHITECTURE</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" target="_self">Home</a></li>
+                <li><a href="studio.html" target="_self">Studio</a></li>
+                <li><a href="gallery.html" class="active" target="_self">Gallery</a></li>
+                <li><a href="pricing.html" target="_self">Pricing</a></li>
+                <li><a href="blog.html" target="_self">Innovation</a></li>
+                <li><a href="dashboard.html" target="_self">Dashboard</a></li>
+                <li><a href="contact.html" class="nav-cta" target="_self">Consult</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+
+    <section id="gallery" class="gallery-section page-gallery">
+        <div class="section-header">
+            <span class="section-label">Inspiration Gallery</span>
+            <h2>Community Designs</h2>
+            <p>Explore creations from our architect community</p>
+        </div>
+        <div class="gallery-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="modern">Modern</button>
+            <button class="filter-btn" data-filter="minimalist">Minimalist</button>
+            <button class="filter-btn" data-filter="luxury">Luxury</button>
+            <button class="filter-btn" data-filter="sustainable">Sustainable</button>
+        </div>
+        <div class="bento-grid" id="gallery-grid">
+            <article class="gallery-card featured" data-category="modern">
+                <div class="card-image"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80" alt="Modern villa" loading="lazy"><div class="card-overlay"><span class="card-badge">Featured</span><div class="card-actions"><button class="card-action-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button><button class="card-action-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></button></div></div></div>
+                <div class="card-content"><h3>Skyline Modern Villa</h3><p>500 yd² • 2 Floors • Glass & Concrete</p><div class="card-meta"><span class="card-author">by Ar. Sharma</span><span class="card-likes">❤ 234</span></div></div>
+            </article>
+            <article class="gallery-card" data-category="minimalist">
+                <div class="card-image"><img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&q=80" alt="Minimalist" loading="lazy"><div class="card-overlay"><div class="card-actions"><button class="card-action-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button><button class="card-action-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></button></div></div></div>
+                <div class="card-content"><h3>Pure Minimalist</h3><p>250 yd² • 1 Floor • Concrete</p><div class="card-meta"><span class="card-author">by Ar. Patel</span><span class="card-likes">❤ 189</span></div></div>
+            </article>
+            <article class="gallery-card" data-category="luxury">
+                <div class="card-image"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80" alt="Luxury" loading="lazy"><div class="card-overlay"><div class="card-actions"><button class="card-action-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button><button class="card-action-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></button></div></div></div>
+                <div class="card-content"><h3>Grand Estate</h3><p>1000 yd² • 3 Floors • Brick & Glass</p><div class="card-meta"><span class="card-author">by Ar. Khan</span><span class="card-likes">❤ 412</span></div></div>
+            </article>
+            <article class="gallery-card" data-category="sustainable">
+                <div class="card-image"><img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=600&q=80" alt="Sustainable" loading="lazy"><div class="card-overlay"><div class="card-actions"><button class="card-action-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button><button class="card-action-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></button></div></div></div>
+                <div class="card-content"><h3>Eco Haven</h3><p>250 yd² • 1 Floor • Wood & Glass</p><div class="card-meta"><span class="card-author">by Ar. Gupta</span><span class="card-likes">❤ 156</span></div></div>
+            </article>
+            <article class="gallery-card" data-category="modern">
+                <div class="card-image"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600&q=80" alt="Urban" loading="lazy"><div class="card-overlay"><div class="card-actions"><button class="card-action-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button><button class="card-action-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></button></div></div></div>
+                <div class="card-content"><h3>Urban Cube</h3><p>500 yd² • 2 Floors • Concrete</p><div class="card-meta"><span class="card-author">by Ar. Reddy</span><span class="card-likes">❤ 278</span></div></div>
+            </article>
+            <article class="gallery-card" data-category="minimalist">
+                <div class="card-image"><img src="https://images.unsplash.com/photo-1600573472592-401b489a3cdc?w=600&q=80" alt="Zen" loading="lazy"><div class="card-overlay"><div class="card-actions"><button class="card-action-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button><button class="card-action-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></button></div></div></div>
+                <div class="card-content"><h3>Zen Retreat</h3><p>120 yd² • 1 Floor • Wood</p><div class="card-meta"><span class="card-author">by Ar. Iyer</span><span class="card-likes">❤ 95</span></div></div>
+            </article>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo" target="_self">
+                    <span class="logo-icon">◈</span>
+                    <span class="logo-text">MORPHITECTURE</span>
+                </a>
+                <p>Replacing static blueprints with interactive 3D digital twins for participative home design.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter" target="_self">𝕏</a>
+                    <a href="#" aria-label="LinkedIn" target="_self">in</a>
+                    <a href="#" aria-label="Instagram" target="_self">📷</a>
+                    <a href="#" aria-label="YouTube" target="_self">▶</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Platform</h4>
+                <ul>
+                    <li><a href="studio.html" target="_self">Design Studio</a></li>
+                    <li><a href="gallery.html" target="_self">Gallery</a></li>
+                    <li><a href="pricing.html" target="_self">Pricing</a></li>
+                    <li><a href="dashboard.html" target="_self">Dashboard</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="blog.html" target="_self">Innovation Hub</a></li>
+                    <li><a href="#" target="_self">Documentation</a></li>
+                    <li><a href="#" target="_self">API Reference</a></li>
+                    <li><a href="#" target="_self">Community</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#" target="_self">About Us</a></li>
+                    <li><a href="contact.html" target="_self">Contact</a></li>
+                    <li><a href="#" target="_self">Careers</a></li>
+                    <li><a href="#" target="_self">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Morphitecture. All rights reserved.</p>
+            <p class="footer-credit">Built with Three.js & vanilla web technologies</p>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="success-modal">
+        <div class="modal-content glass-card">
+            <div class="modal-icon">✓</div>
+            <h3>Configuration Saved!</h3>
+            <p>Your design has been saved to your dashboard.</p>
+            <button class="btn btn-primary" id="modal-close">Continue</button>
+        </div>
+    </div>
+
+    <div class="bottom-sheet-overlay" id="bottom-sheet-overlay"></div>
+    <div class="bottom-sheet" id="bottom-sheet">
+        <div class="bottom-sheet-handle"></div>
+        <div class="bottom-sheet-content" id="bottom-sheet-content"></div>
+    </div>
+
+    <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

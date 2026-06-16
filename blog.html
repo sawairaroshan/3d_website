@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Innovation Hub | Morphitecture</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <nav id="main-nav" class="glass-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo" target="_self">
+                <span class="logo-icon"><svg viewBox="0 0 40 40" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M20 2L4 12v16l16 10 16-10V12L20 2z" stroke="currentColor" stroke-width="2" fill="none"/>
+  <path d="M20 2v36M4 12l16 10 16-10" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+  <path d="M12 17v12l8 5 8-5V17" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+  <circle cx="20" cy="20" r="3" fill="currentColor" opacity="0.8"/>
+</svg></span>
+                <span class="logo-text">MORPHITECTURE</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" target="_self">Home</a></li>
+                <li><a href="studio.html" target="_self">Studio</a></li>
+                <li><a href="gallery.html" target="_self">Gallery</a></li>
+                <li><a href="pricing.html" target="_self">Pricing</a></li>
+                <li><a href="blog.html" class="active" target="_self">Innovation</a></li>
+                <li><a href="dashboard.html" target="_self">Dashboard</a></li>
+                <li><a href="contact.html" class="nav-cta" target="_self">Consult</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+
+    <section id="innovation" class="blog-section page-blog">
+        <div class="reading-progress-container">
+            <div class="reading-progress-bar" id="reading-progress"></div>
+        </div>
+        <div class="section-header">
+            <span class="section-label">Innovation Hub</span>
+            <h2>Architectural Insights</h2>
+            <p>Design trends, sustainability, and technology in modern architecture</p>
+        </div>
+        <div class="blog-categories">
+            <button class="blog-cat active" data-cat="all">All Topics</button>
+            <button class="blog-cat" data-cat="trends">Design Trends</button>
+            <button class="blog-cat" data-cat="sustainability">Sustainability</button>
+            <button class="blog-cat" data-cat="technology">Technology</button>
+            <button class="blog-cat" data-cat="stories">Client Stories</button>
+        </div>
+        <div class="blog-grid" id="blog-grid">
+            <article class="blog-card" data-category="trends"><div class="blog-image"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80" alt="Biophilic" loading="lazy"><span class="blog-tag">Design Trends</span></div><div class="blog-content"><h3>The Rise of Biophilic Design in Urban Homes</h3><p>How integrating natural elements into architecture improves wellbeing and property value in dense urban environments...</p><div class="blog-meta"><span>8 min read</span><span>May 2026</span></div></div></article>
+            <article class="blog-card" data-category="technology"><div class="blog-image"><img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=600&q=80" alt="AI" loading="lazy"><span class="blog-tag">Technology</span></div><div class="blog-content"><h3>AI-Powered Spatial Optimization for Small Plots</h3><p>Machine learning algorithms now generate optimal floor plans for plots as small as 120 square yards without compromising livability...</p><div class="blog-meta"><span>6 min read</span><span>Apr 2026</span></div></div></article>
+            <article class="blog-card" data-category="sustainability"><div class="blog-image"><img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?w=600&q=80" alt="Sustainable" loading="lazy"><span class="blog-tag">Sustainability</span></div><div class="blog-content"><h3>Carbon-Negative Concrete: The Future of Foundation</h3><p>New cement formulations absorb more CO2 during curing than they emit during production, revolutionizing sustainable construction...</p><div class="blog-meta"><span>10 min read</span><span>Apr 2026</span></div></div></article>
+            <article class="blog-card" data-category="stories"><div class="blog-image"><img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=600&q=80" alt="Story" loading="lazy"><span class="blog-tag">Client Stories</span></div><div class="blog-content"><h3>From 2D Blueprint to Digital Twin: The Sharma Residence</h3><p>How a family in Bangalore used Morphitecture to visualize and refine their 500 yd² dream home before breaking ground...</p><div class="blog-meta"><span>5 min read</span><span>Mar 2026</span></div></div></article>
+            <article class="blog-card" data-category="trends"><div class="blog-image"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=600&q=80" alt="Minimalist" loading="lazy"><span class="blog-tag">Design Trends</span></div><div class="blog-content"><h3>Minimalism 3.0: Warmth Without Clutter</h3><p>The evolution of minimalism embraces natural textures and biophilic elements while maintaining spatial purity...</p><div class="blog-meta"><span>7 min read</span><span>Mar 2026</span></div></div></article>
+            <article class="blog-card" data-category="technology"><div class="blog-image"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&q=80" alt="3D Printing" loading="lazy"><span class="blog-tag">Technology</span></div><div class="blog-content"><h3>3D-Printed Wall Systems: Cost Analysis for Pakistani Markets</h3><p>A detailed breakdown of how additive manufacturing reduces construction time and labor costs for residential projects...</p><div class="blog-meta"><span>12 min read</span><span>Feb 2026</span></div></div></article>
+        </div>
+    </section>
+
+    <!-- Featured Architecture Articles Section -->
+    <section class="featured-articles-section">
+        <div class="section-header">
+            <span class="section-label">Construction Trends</span>
+            <h2>Featured Architecture Articles</h2>
+            <p>Deep dives into emerging technologies and design philosophies shaping modern construction</p>
+        </div>
+        <div class="featured-articles-grid">
+            <article class="featured-article-card blog-card" data-category="technology">
+                <div class="blog-image">
+                    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&q=80" alt="Parametric Design" loading="lazy">
+                    <span class="blog-tag">Technology</span>
+                </div>
+                <div class="blog-content">
+                    <h3>Parametric Design: Algorithms Shaping Skyscrapers</h3>
+                    <p>How computational design tools are enabling architects to create complex geometries that were impossible a decade ago...</p>
+                    <div class="blog-meta"><span>9 min read</span><span>May 2026</span></div>
+                </div>
+            </article>
+            <article class="featured-article-card blog-card" data-category="sustainability">
+                <div class="blog-image">
+                    <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?w=600&q=80" alt="Green Roofs" loading="lazy">
+                    <span class="blog-tag">Sustainability</span>
+                </div>
+                <div class="blog-content">
+                    <h3>Living Architecture: Green Roofs in Urban Pakistan</h3>
+                    <p>Exploring how rooftop gardens reduce heat island effect and lower energy costs in dense metropolitan areas...</p>
+                    <div class="blog-meta"><span>7 min read</span><span>Apr 2026</span></div>
+                </div>
+            </article>
+            <article class="featured-article-card blog-card" data-category="trends">
+                <div class="blog-image">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80" alt="Smart Homes" loading="lazy">
+                    <span class="blog-tag">Design Trends</span>
+                </div>
+                <div class="blog-content">
+                    <h3>Smart Homes 2026: Integration Without Compromise</h3>
+                    <p>The latest IoT ecosystems that blend seamlessly into minimalist interiors while delivering full home automation...</p>
+                    <div class="blog-meta"><span>6 min read</span><span>Apr 2026</span></div>
+                </div>
+            </article>
+            <article class="featured-article-card blog-card" data-category="stories">
+                <div class="blog-image">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80" alt="Client Story" loading="lazy">
+                    <span class="blog-tag">Client Stories</span>
+                </div>
+                <div class="blog-content">
+                    <h3>Rebuilding Heritage: The Al-Hassan Estate Restoration</h3>
+                    <p>How modern structural engineering preserved a 50-year-old family home while adding contemporary amenities...</p>
+                    <div class="blog-meta"><span>11 min read</span><span>Mar 2026</span></div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo" target="_self">
+                    <span class="logo-icon"><svg viewBox="0 0 40 40" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M20 2L4 12v16l16 10 16-10V12L20 2z" stroke="currentColor" stroke-width="2" fill="none"/>
+  <path d="M20 2v36M4 12l16 10 16-10" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+  <path d="M12 17v12l8 5 8-5V17" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+  <circle cx="20" cy="20" r="3" fill="currentColor" opacity="0.8"/>
+</svg></span>
+                    <span class="logo-text">MORPHITECTURE</span>
+                </a>
+                <p>Replacing static blueprints with interactive 3D digital twins for participative home design.</p>
+                <div class="social-links">
+                    <a href="https://x.com/morphitecture" aria-label="X (Twitter)" target="_blank" rel="noopener noreferrer">𝕏</a>
+                    <a href="https://linkedin.com/company/morphitecture" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">in</a>
+                    <a href="https://instagram.com/morphitecture" aria-label="Instagram" target="_blank" rel="noopener noreferrer">📷</a>
+                    <a href="https://youtube.com/@morphitecture" aria-label="YouTube" target="_blank" rel="noopener noreferrer">▶</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Platform</h4>
+                <ul>
+                    <li><a href="studio.html" target="_self">Design Studio</a></li>
+                    <li><a href="gallery.html" target="_self">Gallery</a></li>
+                    <li><a href="pricing.html" target="_self">Pricing</a></li>
+                    <li><a href="dashboard.html" target="_self">Dashboard</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="blog.html" target="_self">Innovation Hub</a></li>
+                    <li><a href="contact.html" target="_self">Documentation</a></li>
+                    <li><a href="contact.html" target="_self">API Reference</a></li>
+                    <li><a href="blog.html" target="_self">Community</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="studio.html" target="_self">About Us</a></li>
+                    <li><a href="contact.html" target="_self">Contact</a></li>
+                    <li><a href="contact.html" target="_self">Careers</a></li>
+                    <li><a href="contact.html" target="_self">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Morphitecture. All rights reserved.</p>
+            <p class="footer-credit">Built with Three.js & vanilla web technologies</p>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="success-modal">
+        <div class="modal-content glass-card">
+            <div class="modal-icon">✓</div>
+            <h3>Configuration Saved!</h3>
+            <p>Your design has been saved to your dashboard.</p>
+            <button class="btn btn-primary" id="modal-close">Continue</button>
+        </div>
+    </div>
+
+    <div class="bottom-sheet-overlay" id="bottom-sheet-overlay"></div>
+    <div class="bottom-sheet" id="bottom-sheet">
+        <div class="bottom-sheet-handle"></div>
+        <div class="bottom-sheet-content" id="bottom-sheet-content"></div>
+    </div>
+
+    <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

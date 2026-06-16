@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Morphitecture</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+<base target="_blank">
+</head>
+<body>
+    <nav id="main-nav" class="glass-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo" target="_self">
+                <span class="logo-icon">◈</span>
+                <span class="logo-text">MORPHITECTURE</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" target="_self">Home</a></li>
+                <li><a href="studio.html" target="_self">Studio</a></li>
+                <li><a href="gallery.html" target="_self">Gallery</a></li>
+                <li><a href="pricing.html" target="_self">Pricing</a></li>
+                <li><a href="blog.html" target="_self">Innovation</a></li>
+                <li><a href="dashboard.html" class="active" target="_self">Dashboard</a></li>
+                <li><a href="contact.html" class="nav-cta" target="_self">Consult</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+
+    <section id="dashboard" class="dashboard-section page-dashboard">
+        <div class="section-header">
+            <span class="section-label">Client Command Center</span>
+            <h2>Your Design Dashboard</h2>
+            <p>Manage projects, renders, and saved configurations</p>
+        </div>
+        <div class="dashboard-grid">
+            <div class="dashboard-card glass-card">
+                <div class="dash-card-header"><h3>Active Projects</h3><span class="dash-badge" id="project-count">2</span></div>
+                <div class="project-list" id="project-list">
+                    <div class="project-item"><div class="project-thumb"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=200&q=80" alt="P1"></div><div class="project-info"><h4>Sharma Residence</h4><p>500 yd² • 2 Floors</p><span class="status-badge rendering">Rendering</span></div><button class="project-action"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg></button></div>
+                    <div class="project-item"><div class="project-thumb"><img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=200&q=80" alt="P2"></div><div class="project-info"><h4>Patel Villa</h4><p>250 yd² • 1 Floor</p><span class="status-badge concept">Concept</span></div><button class="project-action"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg></button></div>
+                </div>
+                <div class="dash-card-footer"><button class="btn btn-text">View All Projects →</button></div>
+            </div>
+            <div class="dashboard-card glass-card">
+                <div class="dash-card-header"><h3>Render History</h3><span class="dash-badge" id="render-count">5</span></div>
+                <div class="render-grid" id="render-grid">
+                    <div class="render-thumb"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=300&q=80" alt="R1" loading="lazy"><span class="render-time">2h ago</span></div>
+                    <div class="render-thumb"><img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=300&q=80" alt="R2" loading="lazy"><span class="render-time">Yesterday</span></div>
+                    <div class="render-thumb"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=300&q=80" alt="R3" loading="lazy"><span class="render-time">3 days ago</span></div>
+                    <div class="render-thumb empty-thumb"><span>+</span></div>
+                </div>
+            </div>
+            <div class="dashboard-card glass-card wide-card">
+                <div class="dash-card-header"><h3>Saved Digital Twins</h3><span class="dash-badge" id="twin-count">3</span></div>
+                <div class="twin-list" id="twin-list">
+                    <div class="twin-item"><div class="twin-preview"><div class="twin-3d-placeholder">3D</div></div><div class="twin-info"><h4>Modern Glass Villa</h4><p>500 yd² • Glass • 2 Floors</p><span class="twin-date">Saved May 10, 2026</span></div><div class="twin-actions"><button class="twin-btn load-btn">Load</button><button class="twin-btn delete-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></button></div></div>
+                    <div class="twin-item"><div class="twin-preview"><div class="twin-3d-placeholder">3D</div></div><div class="twin-info"><h4>Minimalist Retreat</h4><p>250 yd² • Concrete • 1 Floor</p><span class="twin-date">Saved May 8, 2026</span></div><div class="twin-actions"><button class="twin-btn load-btn">Load</button><button class="twin-btn delete-btn"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></button></div></div>
+                </div>
+            </div>
+            <div class="dashboard-card glass-card action-card">
+                <div class="dash-card-header"><h3>Quick Actions</h3></div>
+                <div class="quick-actions">
+                    <a href="studio.html" class="quick-action" target="_self"><div class="quick-icon">✏️</div><span>Continue Designing</span></a>
+                    <a href="contact.html" class="quick-action" target="_self"><div class="quick-icon">📅</div><span>Book Consultation</span></a>
+                    <button class="quick-action" id="share-design-btn"><div class="quick-icon">🔗</div><span>Share Design</span></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo" target="_self">
+                    <span class="logo-icon">◈</span>
+                    <span class="logo-text">MORPHITECTURE</span>
+                </a>
+                <p>Replacing static blueprints with interactive 3D digital twins for participative home design.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter" target="_self">𝕏</a>
+                    <a href="#" aria-label="LinkedIn" target="_self">in</a>
+                    <a href="#" aria-label="Instagram" target="_self">📷</a>
+                    <a href="#" aria-label="YouTube" target="_self">▶</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Platform</h4>
+                <ul>
+                    <li><a href="studio.html" target="_self">Design Studio</a></li>
+                    <li><a href="gallery.html" target="_self">Gallery</a></li>
+                    <li><a href="pricing.html" target="_self">Pricing</a></li>
+                    <li><a href="dashboard.html" target="_self">Dashboard</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="blog.html" target="_self">Innovation Hub</a></li>
+                    <li><a href="#" target="_self">Documentation</a></li>
+                    <li><a href="#" target="_self">API Reference</a></li>
+                    <li><a href="#" target="_self">Community</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#" target="_self">About Us</a></li>
+                    <li><a href="contact.html" target="_self">Contact</a></li>
+                    <li><a href="#" target="_self">Careers</a></li>
+                    <li><a href="#" target="_self">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Morphitecture. All rights reserved.</p>
+            <p class="footer-credit">Built with Three.js & vanilla web technologies</p>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="success-modal">
+        <div class="modal-content glass-card">
+            <div class="modal-icon">✓</div>
+            <h3>Configuration Saved!</h3>
+            <p>Your design has been saved to your dashboard.</p>
+            <button class="btn btn-primary" id="modal-close">Continue</button>
+        </div>
+    </div>
+
+    <div class="bottom-sheet-overlay" id="bottom-sheet-overlay"></div>
+    <div class="bottom-sheet" id="bottom-sheet">
+        <div class="bottom-sheet-handle"></div>
+        <div class="bottom-sheet-content" id="bottom-sheet-content"></div>
+    </div>
+
+    <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Morphitecture</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <nav id="main-nav" class="glass-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo" target="_self">
+                <span class="logo-icon"><svg viewBox="0 0 40 40" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M20 2L4 12v16l16 10 16-10V12L20 2z" stroke="currentColor" stroke-width="2" fill="none"/>
+  <path d="M20 2v36M4 12l16 10 16-10" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+  <path d="M12 17v12l8 5 8-5V17" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+  <circle cx="20" cy="20" r="3" fill="currentColor" opacity="0.8"/>
+</svg></span>
+                <span class="logo-text">MORPHITECTURE</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active" target="_self">Home</a></li>
+                <li><a href="studio.html" target="_self">Studio</a></li>
+                <li><a href="gallery.html" target="_self">Gallery</a></li>
+                <li><a href="pricing.html" target="_self">Pricing</a></li>
+                <li><a href="blog.html" target="_self">Innovation</a></li>
+                <li><a href="dashboard.html" target="_self">Dashboard</a></li>
+                <li><a href="contact.html" class="nav-cta" target="_self">Consult</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div id="hero-canvas-container" class="hero-canvas-container">
+            <canvas id="hero-canvas"></canvas>
+        </div>
+        <div class="hero-mobile-fallback">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80" alt="Modern architectural visualization">
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                <span>Next-Gen Architectural Visualization</span>
+            </div>
+            <h1 class="hero-title">Design Your<br><span class="neon-text">Future</span> Home</h1>
+            <p class="hero-subtitle">Replace static blueprints with interactive 3D digital twins. Participate in every design decision with spatial clarity.</p>
+            <div class="hero-cta-group">
+                <a href="studio.html" class="btn btn-primary btn-glow" target="_self">
+                    <span>Launch Studio</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="gallery.html" class="btn btn-secondary" target="_self">Explore Gallery</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item"><span class="stat-number" data-count="847">0</span><span class="stat-label">Designs Created</span></div>
+                <div class="stat-divider"></div>
+                <div class="stat-item"><span class="stat-number" data-count="120">0</span><span class="stat-label">Sq Yd Min Plot</span></div>
+                <div class="stat-divider"></div>
+                <div class="stat-item"><span class="stat-number" data-count="60">0</span><span class="stat-label">FPS Target</span></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+            <span class="scroll-text">Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- Value Strip -->
+    <section class="value-strip">
+        <div class="value-container">
+            <div class="value-item"><div class="value-icon">🏗️</div><h3>Participative Design</h3><p>Make informed spatial decisions with real-time 3D feedback</p></div>
+            <div class="value-item"><div class="value-icon">⚡</div><h3>Instant Visualization</h3><p>See changes in under 200ms — no rendering farm required</p></div>
+            <div class="value-item"><div class="value-icon">💾</div><h3>Digital Twin Archive</h3><p>Save, compare, and evolve your home designs over time</p></div>
+            <div class="value-item"><div class="value-icon">📱</div><h3>Mobile Optimized</h3><p>Graceful degradation ensures 60fps on mid-tier devices</p></div>
+        </div>
+    </section>
+
+    <!-- Featured Preview Section -->
+    <section class="preview-section">
+        <div class="section-header">
+            <span class="section-label">Get Started</span>
+            <h2>Your Design Journey</h2>
+            <p>From concept to consultation in four simple steps</p>
+        </div>
+        <div class="journey-grid">
+            <a href="studio.html" class="journey-card" target="_self">
+                <div class="journey-step">01</div>
+                <h3>Configure</h3>
+                <p>Select plot size, shape, floors, and materials in our interactive 3D studio.</p>
+                <span class="journey-link">Launch Studio →</span>
+            </a>
+            <a href="gallery.html" class="journey-card" target="_self">
+                <div class="journey-step">02</div>
+                <h3>Get Inspired</h3>
+                <p>Browse community designs and see what others have created.</p>
+                <span class="journey-link">View Gallery →</span>
+            </a>
+            <a href="pricing.html" class="journey-card" target="_self">
+                <div class="journey-step">03</div>
+                <h3>Estimate</h3>
+                <p>Get transparent, real-time pricing for your configuration.</p>
+                <span class="journey-link">See Pricing →</span>
+            </a>
+            <a href="contact.html" class="journey-card" target="_self">
+                <div class="journey-step">04</div>
+                <h3>Consult</h3>
+                <p>Book a session with our architects to refine your vision.</p>
+                <span class="journey-link">Book Now →</span>
+            </a>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo" target="_self">
+                    <span class="logo-icon"><svg viewBox="0 0 40 40" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M20 2L4 12v16l16 10 16-10V12L20 2z" stroke="currentColor" stroke-width="2" fill="none"/>
+  <path d="M20 2v36M4 12l16 10 16-10" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+  <path d="M12 17v12l8 5 8-5V17" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+  <circle cx="20" cy="20" r="3" fill="currentColor" opacity="0.8"/>
+</svg></span>
+                    <span class="logo-text">MORPHITECTURE</span>
+                </a>
+                <p>Replacing static blueprints with interactive 3D digital twins for participative home design.</p>
+                <div class="social-links">
+                    <a href="https://x.com/morphitecture" aria-label="X (Twitter)" target="_blank" rel="noopener noreferrer">𝕏</a>
+                    <a href="https://linkedin.com/company/morphitecture" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">in</a>
+                    <a href="https://instagram.com/morphitecture" aria-label="Instagram" target="_blank" rel="noopener noreferrer">📷</a>
+                    <a href="https://youtube.com/@morphitecture" aria-label="YouTube" target="_blank" rel="noopener noreferrer">▶</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Platform</h4>
+                <ul>
+                    <li><a href="studio.html" target="_self">Design Studio</a></li>
+                    <li><a href="gallery.html" target="_self">Gallery</a></li>
+                    <li><a href="pricing.html" target="_self">Pricing</a></li>
+                    <li><a href="dashboard.html" target="_self">Dashboard</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="blog.html" target="_self">Innovation Hub</a></li>
+                    <li><a href="contact.html" target="_self">Documentation</a></li>
+                    <li><a href="contact.html" target="_self">API Reference</a></li>
+                    <li><a href="blog.html" target="_self">Community</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="studio.html" target="_self">About Us</a></li>
+                    <li><a href="contact.html" target="_self">Contact</a></li>
+                    <li><a href="contact.html" target="_self">Careers</a></li>
+                    <li><a href="contact.html" target="_self">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Morphitecture. All rights reserved.</p>
+            <p class="footer-credit">Built with Three.js & vanilla web technologies</p>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="success-modal">
+        <div class="modal-content glass-card">
+            <div class="modal-icon">✓</div>
+            <h3>Configuration Saved!</h3>
+            <p>Your design has been saved to your dashboard.</p>
+            <button class="btn btn-primary" id="modal-close">Continue</button>
+        </div>
+    </div>
+
+    <div class="bottom-sheet-overlay" id="bottom-sheet-overlay"></div>
+    <div class="bottom-sheet" id="bottom-sheet">
+        <div class="bottom-sheet-handle"></div>
+        <div class="bottom-sheet-content" id="bottom-sheet-content"></div>
+    </div>
+
+    <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
